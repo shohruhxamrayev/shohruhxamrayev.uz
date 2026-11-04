@@ -109,7 +109,7 @@
     var counts = {
       books: books.length ? books.length + ' books' : '',
       journal: journal.length ? journal.length + ' entries' : '',
-      projects: '2 projects',
+      projects: '3 projects',
       studio: studio ? (studio.quotes.length + studio.movies.length + studio.rules.length) + ' picks' : ''
     };
     function put() {
@@ -146,7 +146,7 @@
       }
       if (k === 'projects') {
         return '<span class="hm-peek-img hm-peek-wide"><img src="projects/img/makon-after.jpg" alt=""></span>' +
-          '<span class="hm-peek-k">2 projects</span><span class="hm-peek-t">Makon · Personal Website</span>';
+          '<span class="hm-peek-k">3 projects</span><span class="hm-peek-t">Makon · CareerPath · Personal Website</span>';
       }
       if (k === 'essays') {
         return '<span class="hm-peek-k" data-essay-k>Essays</span><span class="hm-peek-t" data-essay-t>Loading…</span>';

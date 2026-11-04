@@ -15,11 +15,11 @@ PERSON = {
     "url": SITE + "/", "image": SITE + "/shohruh-xamrayev.jpg",
     "jobTitle": "Founder of Makon",
     "description": "Shohruh Xamrayev is the founder of Makon, a studio where you redesign a room with AI, build it in 3D and design every piece of furniture. He writes essays, keeps notes on books and builds web products.",
-    "worksFor": {"@type": "Organization", "@id": SITE + "/projects/makon.html#org", "name": "Makon", "url": "https://makon-khaki.vercel.app/"},
+    "worksFor": {"@type": "Organization", "@id": SITE + "/projects/makon.html#org", "name": "Makon", "url": "https://www.makonbuild.uz/"},
     "knowsAbout": ["Web development", "Product design", "Artificial intelligence", "Economics", "Psychology", "Technology", "History"],
     "sameAs": SOCIALS,
 }
-MAKON_LIVE = "https://makon-khaki.vercel.app/"
+MAKON_LIVE = "https://www.makonbuild.uz/"
 MAKON_ORG = {"@type": "Organization", "@id": SITE + "/projects/makon.html#org", "name": "Makon",
              "description": "Room design studio: redesign a room with AI from one photo, build it as a floor plan and 3D room, design and place every piece of furniture, and get a build brief.",
              "founder": {"@id": PERSON_ID}, "url": MAKON_LIVE,
@@ -56,7 +56,9 @@ OVERRIDES = {
                    "Shohruh Xamrayev is the founder of Makon. Essays, book notes, a travel journal and projects about learning, building and writing."),
     "about.html": ("About Shohruh Xamrayev — Founder of Makon",
                    "About Shohruh Xamrayev, founder of Makon: curiosity, building things on my own, and caring about the people around me."),
-    "projects.html": (None, "Projects by Shohruh Xamrayev, including Makon, an AI room-redesign studio he founded, and this website."),
+    "projects.html": (None, "Projects by Shohruh Xamrayev: Makon, the room design studio he founded, CareerPath, an education and career platform for students, and this website."),
+    "projects/careerpath.html": ("CareerPath by Shohruh Xamrayev — education and career platform",
+                                 "CareerPath, built by Shohruh Xamrayev: one student profile matched against 1,517 universities, 377 scholarships and opportunities, 1,016 careers, live jobs and courses."),
     "projects/makon.html": ("Makon by Shohruh Xamrayev — AI room redesign",
                             "Makon, founded and built by Shohruh Xamrayev: redesign a room with AI from one photo, build it as a floor plan and a 3D room, design every piece of furniture and get a build brief."),
     "essays.html": (None, "Essays by Shohruh Xamrayev on psychology, money, habits, the mind and character."),
@@ -103,6 +105,14 @@ for path in pages:
                  {"@type": "SoftwareApplication", "name": "Makon", "applicationCategory": "DesignApplication", "operatingSystem": "Web",
                   "description": OVERRIDES[path][1], "creator": {"@id": PERSON_ID}, "author": {"@id": PERSON_ID},
                   "publisher": {"@id": SITE + "/projects/makon.html#org"}, "url": MAKON_LIVE, "image": img,
+                  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
+                 {"@type": "Person", "@id": PERSON_ID, "name": NAME, "url": SITE + "/", "sameAs": SOCIALS}]
+    elif path == "projects/careerpath.html":
+        img = SITE + "/projects/img/cp-home.jpg"
+        graph = [{"@type": "SoftwareApplication", "name": "CareerPath", "applicationCategory": "EducationalApplication", "operatingSystem": "Web",
+                  "description": OVERRIDES[path][1], "creator": {"@id": PERSON_ID}, "author": {"@id": PERSON_ID},
+                  "url": "https://careerpath-dusky.vercel.app/", "image": img,
+                  "sameAs": ["https://github.com/shohruhxamrayev/careerpath"],
                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
                  {"@type": "Person", "@id": PERSON_ID, "name": NAME, "url": SITE + "/", "sameAs": SOCIALS}]
     elif path.startswith("essays/"):
