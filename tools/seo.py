@@ -7,7 +7,7 @@ SITE = "https://www.shohruhxamrayev.uz"
 NAME = "Shohruh Xamrayev"
 PERSON_ID = SITE + "/#person"
 DEFAULT_IMG = SITE + "/og-image.jpg"
-SOCIALS = ["https://www.linkedin.com/in/shohruh-xamrayev-4703a8361", "https://github.com/shohruhxamrayev",
+SOCIALS = ["https://www.linkedin.com/in/shohruhxamrayev", "https://github.com/shohruhxamrayev",
            "https://x.com/shohruhxamrayev", "https://t.me/shohruhxamrayev"]
 PERSON = {
     "@type": "Person", "@id": PERSON_ID, "name": NAME, "givenName": "Shohruh", "familyName": "Xamrayev",
